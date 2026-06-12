@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+# generated GIFs except the README demo
+*.gif
+!demo.gif
